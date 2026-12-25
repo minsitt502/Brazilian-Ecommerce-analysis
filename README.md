@@ -1,7 +1,8 @@
 # Brazilian E-Commerce Data Analysis: Late Deliveries and Reviews
 
 ![Dashboard](dashboard.png)
-
+## Why I chose this question
+I wanted to go beyond a sales chart and look at what happens to customers when an order arrives late, and what a business could do about it.
 ## Overview
 A late delivery can cost an online business more than time: it can affect how customers rate their purchase. This project uses Olist's public e-commerce data to examine how late deliveries relate to review scores, when delays were worst, and where the business should act first.
 
