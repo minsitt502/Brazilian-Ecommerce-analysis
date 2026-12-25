@@ -85,7 +85,7 @@ SQL (SQLite), Python (pandas), Google Colab, Tableau
 ## Repository files
 | File | Description |
 |---|---|
-| `late_delivery_analysis.ipynb` | Python and SQL analysis |
+| `Brazilian_E_Commerce_Data_Analysis.ipynb` | Python and SQL analysis |
 | `Brazilian E-Commerce Data Analysis.twbx` | Tableau workbook with data |
 | `dashboard.png` | Dashboard preview |
 
